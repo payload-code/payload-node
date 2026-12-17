@@ -209,3 +209,19 @@ export class CheckFront extends Armrest.Model {
 export class CheckBack extends Armrest.Model {
   static spec = { object: 'check_back' }
 }
+
+export class Dispute extends Armrest.Model {
+  static spec = { object: 'dispute' }
+}
+
+export class DisputeStage extends Armrest.Model {
+  static spec = { object: 'dispute_stage' }
+}
+
+export class DisputeResponse extends Armrest.Model {
+  static spec = { object: 'dispute_response' }
+}
+
+export class DisputeAttachment extends Armrest.Model {
+  static spec = { object: 'dispute_attachment' }
+}

@@ -9,10 +9,12 @@ export function billingScheduleFixture(customer, processingAccount) {
       type: 'subscription',
       customer_id: customer.id,
       processing_id: processingAccount.id,
-      charges: payload.BillingCharge({
-        type: 'option_1',
-        amount: 5.00,
-      }),
+      charges: [
+        payload.BillingCharge({
+          type: 'option_1',
+          amount: 5.00,
+        }),
+      ],
     }),
   )
 }

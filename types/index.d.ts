@@ -114,6 +114,14 @@ declare module 'payload-api' {
         class CheckFront extends ARMObject {}
 
         class CheckBack extends ARMObject {}
+
+        class Dispute extends ARMObject {}
+
+        class DisputeStage extends ARMObject {}
+
+        class DisputeResponse extends ARMObject {}
+
+        class DisputeAttachment extends ARMObject {}
     }
 
     export default pl
